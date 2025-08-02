@@ -15,6 +15,7 @@ OHIHAT = 4
 CHIHAT = 5
 CRASH = 6
 
+
 -- GLOBALS
 
 BeatGrid = {}
