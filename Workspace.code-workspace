@@ -1,12 +1,12 @@
 {
   "folders": [
     {
-      "name": "Game",
+      "name": "Don't Drop The Beat!",
       "path": "./game",
     },
     {
       "name": "Tools",
-    "path": "./tools",
+      "path": "./tools",
     },
     {
       "name": "Resources",
